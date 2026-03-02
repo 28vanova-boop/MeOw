@@ -1,0 +1,36 @@
+/* Global styles */
+body {
+    background-color: #FFFFFF;
+    color: #666666;
+}
+
+/* Header */
+header {
+    background-color: #00B386;
+    color: #FFFFFF;
+}
+
+/* Navigation */
+nav {
+    background-color: #70DBDB;
+}
+
+/* h2 headings */
+h2 {
+    color: #00664D;
+}
+
+/* Definition terms */
+dt {
+    color: #00664D;
+}
+
+/* Barn class */
+.barn {
+    color: #70DBDB;
+}
+
+/* Remove space under header */
+h1 {
+    margin-bottom: 0;
+}
